@@ -1,168 +1,338 @@
-YECXZCODE
+<!--
+  YECXZCODE
+  GLITCH SYSTEM / PERSONAL DEVELOPER PROFILE
+  VERSION 2.0
+--><div align="center">"YECXZCODE"
 
-"Header" (https://capsule-render.vercel.app/api?type=waving&color=0:050505,40:101820,100:00FF88&height=220&section=header&text=YECXZCODE&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=INDEPENDENT%20DEVELOPER%20%2F%2F%20TECHNOLOGY&descSize=14&descAlignY=60)
+"Y E C X Z C O D E"
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=%3E+SYSTEM+INITIALIZED...;%3E+WELCOME+TO+YECXZCODE;%3E+BUILDING+SOMETHING+NEW...;%3E+THINK.+CODE.+CREATE." alt="Typing animation" />
-</p><p align="center">
-  <a href="https://github.com/yecxzcode">
-    <img src="https://img.shields.io/badge/GITHUB-YECXZCODE-080808?style=for-the-badge&logo=github&logoColor=00ff88" alt="GitHub"/>
-  </a>
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-080808?style=for-the-badge&logo=statuspage&logoColor=00ff88" alt="Status"/>
-  <img src="https://img.shields.io/badge/MODE-DEVELOPMENT-080808?style=for-the-badge&logo=visualstudiocode&logoColor=00ff88" alt="Development"/>
-</p>---
+INDEPENDENT DEVELOPER · TECHNOLOGY EXPLORER
 
-01. ABOUT
+ ██╗   ██╗███████╗ ██████╗██╗  ██╗███████╗ ██████╗ ██████╗ ██████╗ ███████╗
+ ╚██╗ ██╔╝██╔════╝██╔════╝╚██╗██╔╝██╔════╝██╔═══██╗██╔══██╗██╔══██╗██╔════╝
+  ╚████╔╝ █████╗  ██║      ╚███╔╝ ███████╗██║   ██║██║  ██║██║  ██║█████╗
+   ╚██╔╝  ██╔══╝  ██║      ██╔██╗ ╚════██║██║   ██║██║  ██║██║  ██║██╔══╝
+    ██║   ███████╗╚██████╗██╔╝ ██╗███████║╚██████╔╝██████╔╝██████╔╝███████╗
+    ╚═╝   ╚══════╝ ╚═════╝╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═════╝ ╚═════╝ ╚══════╝
+
+"[ SYSTEM ONLINE ]" " [ ACCESS GRANTED ]" " [ DEVELOPER MODE ]"
+
+</div>---
+
+00 // SYSTEM INFORMATION
+
+[IDENTITY]
+username = YECXZCODE
+type     = Independent Developer
+platform = GitHub
+status   = Active
+
+[ENVIRONMENT]
+mode     = Development
+focus    = Programming & Technology
+access   = Open Source Exploration
+
+[CURRENT OBJECTIVE]
+Learn -> Experiment -> Develop -> Improve
+
+---
+
+01 // ABOUT ME
 
 ┌──[ yecxzcode@github ]
 └─$ whoami
 
-Name       : YECXZCODE
-Role       : Independent Developer
-Focus      : Software & Technology
-Environment: Development
-Status     : Always Learning
+YECXZCODE
 
 Hello, I'm YECXZCODE.
 
-I enjoy exploring technology, programming, software development, and experimenting with new ideas.
+I'm an independent developer with an interest in software development, programming, digital technology, and system exploration.
 
-My main interest is building applications and digital projects while continuously learning how different technologies work together.
+I enjoy building things from scratch, experimenting with different programming languages, understanding how applications work, and turning ideas into functional projects.
 
-I believe programming is more than writing lines of code. It is about solving problems, understanding systems, and creating something useful.
+My development journey is driven by curiosity. I like exploring new concepts, solving technical problems, and finding better ways to implement an idea.
 
-I don't try to know everything. I prefer learning, testing, making mistakes, and improving step by step.
+I don't believe that being a developer means knowing everything. Learning, testing, making mistakes, and improving are all part of the process.
 
----
-
-02. WHAT I'M INTERESTED IN
-
-Field| Interest
-Software Development| Application architecture and software
-Web Development| Modern websites and web applications
-Android Development| Native Android applications
-Backend Development| APIs and server-side systems
-Artificial Intelligence| AI systems and integration
-Cybersecurity| Security fundamentals and system protection
-Automation| Scripts and workflow automation
-UI/UX Design| Clean and functional interfaces
+I build because I'm curious about what I can create.
 
 ---
 
-03. TECHNOLOGY STACK
+02 // DEVELOPER PROFILE
+
++---------------------------------------+
+|             USER PROFILE              |
++---------------------------------------+
+|                                       |
+|  USERNAME   : YECXZCODE               |
+|  ROLE       : Developer               |
+|  INTEREST   : Technology              |
+|  SPECIALTY  : Exploration              |
+|  APPROACH   : Independent Learning    |
+|  STATUS     : Continuously Improving  |
+|                                       |
++---------------------------------------+
+
+Main Interests
+
+- Software and application development.
+- Web technologies and modern interfaces.
+- Android application development.
+- Backend architecture and databases.
+- Artificial intelligence and automation.
+- Programming language experimentation.
+- Cybersecurity fundamentals.
+- System design and optimization.
+
+---
+
+03 // TECHNOLOGY STACK
+
+Technology is a tool. Understanding how to use it properly matters more than collecting programming languages.
 
 Programming Languages
 
-"Python" (https://img.shields.io/badge/Python-080808?style=flat-square&logo=python&logoColor=3776AB)
-"Kotlin" (https://img.shields.io/badge/Kotlin-080808?style=flat-square&logo=kotlin&logoColor=7F52FF)
-"Java" (https://img.shields.io/badge/Java-080808?style=flat-square&logo=openjdk&logoColor=ED8B00)
-"JavaScript" (https://img.shields.io/badge/JavaScript-080808?style=flat-square&logo=javascript&logoColor=F7DF1E)
-"PHP" (https://img.shields.io/badge/PHP-080808?style=flat-square&logo=php&logoColor=777BB4)
-"Dart" (https://img.shields.io/badge/Dart-080808?style=flat-square&logo=dart&logoColor=0175C2)
+Technology| Purpose
+Python| Programming and automation
+Kotlin| Android development
+Java| Application development
+JavaScript| Web development
+PHP| Backend development
+Dart| Application development
 
-Web Technologies
+Web Development
 
-"HTML5" (https://img.shields.io/badge/HTML5-080808?style=flat-square&logo=html5&logoColor=E34F26)
-"CSS3" (https://img.shields.io/badge/CSS3-080808?style=flat-square&logo=css3&logoColor=1572B6)
-"JavaScript" (https://img.shields.io/badge/JavaScript-080808?style=flat-square&logo=javascript&logoColor=F7DF1E)
+- HTML
+- CSS
+- JavaScript
+- Responsive Web Design
+- API Integration
+- Frontend Development
 
-Tools & Platforms
+Development Environment
 
-"Git" (https://img.shields.io/badge/Git-080808?style=flat-square&logo=git&logoColor=F05032)
-"GitHub" (https://img.shields.io/badge/GitHub-080808?style=flat-square&logo=github&logoColor=FFFFFF)
-"Linux" (https://img.shields.io/badge/Linux-080808?style=flat-square&logo=linux&logoColor=FCC624)
-"VS Code" (https://img.shields.io/badge/VS_Code-080808?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
-"Firebase" (https://img.shields.io/badge/Firebase-080808?style=flat-square&logo=firebase&logoColor=FFCA28)
-"Supabase" (https://img.shields.io/badge/Supabase-080808?style=flat-square&logo=supabase&logoColor=3FCF8E)
+- Git
+- GitHub
+- Linux
+- Visual Studio Code
+- Android Studio
+- Termux
 
----
+Backend & Database Exploration
 
-04. DEVELOPMENT PRINCIPLES
-
-[01] Write code with a purpose.
-[02] Understand before implementing.
-[03] Keep systems maintainable.
-[04] Test, debug, and improve.
-[05] Focus on functionality.
-[06] Learn from every project.
-[07] Never stop experimenting.
-
-Good development is not about writing the most code.
-
-It is about creating solutions that work, are understandable, and can be improved over time.
+- Firebase
+- Supabase
+- PostgreSQL
+- REST API
+- Database Architecture
 
 ---
 
-05. CURRENT EXPLORATION
+04 // DEVELOPMENT PHILOSOPHY
 
-Areas I enjoy exploring:
+   CODE IS A TOOL.
+   LOGIC IS THE FOUNDATION.
+   CREATIVITY IS THE DIFFERENCE.
 
-- Building Android applications using Kotlin.
-- Creating responsive web applications.
-- Designing backend and database structures.
-- Exploring artificial intelligence integration.
-- Learning about programming language design.
-- Understanding application security.
-- Experimenting with automation and development tools.
+My development principles:
 
-Technology is constantly evolving, and there is always something new worth exploring.
+01. Understand First
 
----
+Understand the problem before writing the solution.
 
-06. GITHUB STATISTICS
+02. Keep It Practical
 
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=yecxzcode&show_icons=true&hide_border=true&bg_color=080808&title_color=00FF88&icon_color=00FF88&text_color=CCCCCC&rank_icon=github)
+Build features that have a clear purpose.
 
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=yecxzcode&layout=compact&hide_border=true&bg_color=080808&title_color=00FF88&text_color=CCCCCC)
+03. Learn Continuously
 
-"GitHub Streak" (https://github-readme-streak-stats.herokuapp.com/?user=yecxzcode&theme=dark&hide_border=true&background=080808&ring=00FF88&fire=00FF88&currStreakLabel=00FF88)
+Technology never stops evolving.
 
----
+04. Experiment
 
-07. CONTRIBUTION GRAPH
+Try new approaches and discover better solutions.
 
-"Activity Graph" (https://github-readme-activity-graph.vercel.app/graph?username=yecxzcode&bg_color=080808&color=00FF88&line=00FF88&point=FFFFFF&area=true&hide_border=true)
+05. Improve
 
----
+Review, debug, optimize, and maintain existing projects.
 
-08. MY WORKSPACE
+06. Build Independently
 
-I use GitHub to organize my development work, maintain source code, experiment with ideas, and document projects.
-
-Each repository is part of my development journey.
-
-Explore my repositories:
-
-""Repositories" (https://img.shields.io/badge/EXPLORE-REPOSITORIES-080808?style=for-the-badge&logo=github&logoColor=00FF88)" (https://github.com/yecxzcode?tab=repositories)
+Learn to understand the entire development process instead of depending entirely on ready-made solutions.
 
 ---
 
-09. CONTACT
+05 // CURRENT EXPLORATION
 
-GitHub is currently my main development space.
+My interests cover several areas of development.
 
-""GitHub Profile" (https://img.shields.io/badge/VISIT-MY_GITHUB-080808?style=for-the-badge&logo=github&logoColor=00FF88)" (https://github.com/yecxzcode)
+Software Development
+
+Exploring application structures, programming logic, and maintainable code.
+
+Android Development
+
+Experimenting with native Android applications, Kotlin, user interfaces, and application architecture.
+
+Web Development
+
+Building responsive websites, interactive interfaces, and web-based systems.
+
+Artificial Intelligence
+
+Exploring AI integration, intelligent applications, and automation.
+
+Programming Concepts
+
+Learning how programming languages, interpreters, parsers, and software systems work.
+
+Cybersecurity
+
+Understanding fundamental security concepts, secure development practices, and system protection.
 
 ---
 
-10. END OF TRANSMISSION
+06 // PROJECT WORKSPACE
 
---------------------------------------------
+GitHub is where I organize my code, experiment with development ideas, and maintain my projects.
 
-  YECXZCODE
+My repositories may contain:
 
-  No shortcuts.
-  No limits to learning.
-  Just code, curiosity and consistency.
+- Application prototypes.
+- Development experiments.
+- Programming tools.
+- Web projects.
+- Android projects.
+- Backend experiments.
+- Learning projects.
 
-  SYSTEM STATUS : ACTIVE
-  CONNECTION    : ESTABLISHED
-  NEXT PROJECT  : LOADING...
+Repository
 
---------------------------------------------
+"Explore all YECXZCODE repositories" (https://github.com/yecxzcode?tab=repositories)
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,50:101820,100:050505&height=120&section=footer" width="100%" alt="Footer"/>
-</p><p align="center">
-  <sub>YECXZCODE / Independent Developer / 2026</sub>
-</p>
+"View my GitHub profile" (https://github.com/yecxzcode)
+
+---
+
+07 // DEVELOPMENT WORKFLOW
+
+$ initialize project
+
+[01] ANALYZE
+     Understand the requirements.
+
+[02] PLAN
+     Design the structure and architecture.
+
+[03] DEVELOP
+     Implement the functionality.
+
+[04] TEST
+     Find errors and unexpected behavior.
+
+[05] DEBUG
+     Fix problems and improve the code.
+
+[06] RELEASE
+     Prepare the project for use.
+
+[07] MAINTAIN
+     Continue improving the system.
+
+---
+
+08 // GITHUB STATISTICS
+
+My GitHub activity and repository statistics:
+
+Overview
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=yecxzcode&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF99&text_color=C9D1D9&icon_color=00FF99)
+
+Most Used Languages
+
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=yecxzcode&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF99&text_color=C9D1D9)
+
+Contribution Streak
+
+"GitHub Streak" (https://github-readme-streak-stats.herokuapp.com/?user=yecxzcode&theme=dark&hide_border=true&background=0D1117&ring=00FF99&fire=FF3366&currStreakLabel=00FF99)
+
+---
+
+09 // CONTRIBUTION ACTIVITY
+
++--------------------------------------+
+|          GITHUB ACTIVITY             |
++--------------------------------------+
+|                                      |
+|  Every commit is part of the journey.|
+|  Every project is an experiment.     |
+|  Every error is an opportunity.      |
+|                                      |
++--------------------------------------+
+
+"Contribution Graph" (https://github-readme-activity-graph.vercel.app/graph?username=yecxzcode&bg_color=0D1117&color=00FF99&line=00FF99&point=FFFFFF&area=true&hide_border=true)
+
+---
+
+10 // PERSONAL DEVELOPMENT GOALS
+
+development_goals:
+  - Improve programming fundamentals
+  - Build more complete applications
+  - Understand software architecture
+  - Develop better problem-solving skills
+  - Explore new technologies
+  - Write maintainable code
+  - Improve project documentation
+
+long_term_direction:
+  - Independent software development
+  - Advanced application development
+  - AI and intelligent systems
+  - Software engineering
+
+---
+
+11 // CONNECT
+
+Interested in my work or want to explore my repositories?
+
+You can find my development activity here:
+
+GitHub: "github.com/yecxzcode" (https://github.com/yecxzcode)
+
+Repositories: "github.com/yecxzcode?tab=repositories" (https://github.com/yecxzcode?tab=repositories)
+
+---
+
+12 // END OF TRANSMISSION
+
+     ___________________________________
+
+          Y E C X Z C O D E
+
+     ___________________________________
+
+          SYSTEM STATUS : ONLINE
+          USER          : AUTHORIZED
+          MODE          : DEVELOPMENT
+          CONNECTION    : ESTABLISHED
+
+     ___________________________________
+
+          THINK DIFFERENT.
+          BUILD SOMETHING.
+          KEEP IMPROVING.
+
+          END OF TRANSMISSION.
+
+     ___________________________________
+
+<div align="center">"YECXZCODE"
+
+"INDEPENDENT DEVELOPER // 2026"
+
+NOTHING IS BUILT WITHOUT AN IDEA.
+
+</div>
