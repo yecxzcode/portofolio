@@ -7,6 +7,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=520&lines=Building+ideas+into+software;Learning+something+new+every+day;Web+%7C+Android+%7C+Automation;Stay+curious.+Keep+building." alt="Typing introduction" />
 
 "⌘ GitHub" (https://github.com/yecxzcode)　·　"▤ Projects" (https://github.com/yecxzcode?tab=repositories)　·　"✦ Releases" (https://github.com/yecxzcode/portfolio/releases)
+
 </div>
 
 ---
