@@ -1,0 +1,64 @@
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:2563EB,100:06B6D4&height=180&section=header&text=YECXZCODE&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" alt="YECXZCODE animated header" />
+
+### Independent Developer · Curious by Nature
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=520&lines=Building+ideas+into+software;Learning+something+new+every+day;Web+%7C+Android+%7C+Automation;Stay+curious.+Keep+building." alt="Typing introduction" />
+
+[GitHub](https://github.com/yecxzcode) · [Repositories](https://github.com/yecxzcode?tab=repositories)
+
+</div>
+
+---
+
+## About
+
+I explore technology, build software, and turn ideas into useful projects.
+This profile is my workspace for experiments, learning, and things worth sharing.
+
+## Focus
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Software-111827?style=for-the-badge&logo=codeforces&logoColor=white" alt="Software development" />
+  <img src="https://img.shields.io/badge/Web-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web development" />
+  <img src="https://img.shields.io/badge/Android-166534?style=for-the-badge&logo=android&logoColor=white" alt="Android development" />
+  <img src="https://img.shields.io/badge/AI_%26_Automation-6D28D9?style=for-the-badge&logo=openai&logoColor=white" alt="AI and automation" />
+</p>
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,kotlin,java,js,php,html,css,git,linux&perline=5" alt="Technologies" />
+</p>
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=yecxzcode&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yecxzcode&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used languages" />
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=yecxzcode&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+
+</div>
+
+## Contribution Animation
+
+<div align="center">
+
+<img width="95%" src="https://raw.githubusercontent.com/yecxzcode/yecxzcode/output/snake.svg" alt="Animated contribution graph" />
+
+</div>
+
+---
+
+<div align="center">
+
+> Stay curious. Keep it simple. Make it useful.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:111827&height=100&section=footer" alt="Animated footer" />
+
+**YECXZCODE** · Keep building.
+
+</div>
