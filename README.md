@@ -27,7 +27,7 @@ This profile is my workspace for experiments, learning, and things worth sharing
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,kotlin,java,js,php,html,css,git,linux,flutter,dart,rust,gradle,go,ts,Tsx&perline=5" alt="Technologies" />
+  <img src="https://skillicons.dev/icons?i=python,kotlin,java,js,php,html,css,git,linux,flutter,dart,rust,gradle,go,ts,angular&perline=5" alt="Technologies" />
 </p>
 
 ## GitHub Activity
