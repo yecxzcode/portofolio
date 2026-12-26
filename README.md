@@ -23,9 +23,6 @@ This profile is my workspace for experiments, learning, and things worth sharing
   <img src="https://img.shields.io/badge/Software-111827?style=for-the-badge&logo=codeforces&logoColor=white" alt="Software development" />
   <img src="https://img.shields.io/badge/Web-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web development" />
   <img src="https://img.shields.io/badge/Android-166534?style=for-the-badge&logo=android&logoColor=white" alt="Android development" />
-  <img src="https://img.shields.io/badge/AI_%26_Automation-6D28D9?style=for-the-badge&logo=openai&logoColor=white" alt="AI and automation" />
-</p>
-
 ## Tech Stack
 
 <p align="center">
