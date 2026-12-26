@@ -34,7 +34,10 @@ This profile is my workspace for experiments, learning, and things worth sharing
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yecxzcode&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yecxzcode&theme=github_dark"
+  alt="GitHub Statistics"
+/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yecxzcode&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used languages" />
 
 <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=yecxzcode&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
