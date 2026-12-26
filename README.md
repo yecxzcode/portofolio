@@ -23,6 +23,7 @@ This profile is my workspace for experiments, learning, and things worth sharing
   <img src="https://img.shields.io/badge/Software-111827?style=for-the-badge&logo=codeforces&logoColor=white" alt="Software development" />
   <img src="https://img.shields.io/badge/Web-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web development" />
   <img src="https://img.shields.io/badge/Android-166534?style=for-the-badge&logo=android&logoColor=white" alt="Android development" />
+  
 ## Tech Stack
 
 <p align="center">
