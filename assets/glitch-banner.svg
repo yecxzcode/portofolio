@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="YECXZCODE cyber glitch banner">
+  <defs>
+    <style>
+      .bg { fill: #090b0f; }
+      .grid { stroke: #171c26; stroke-width: 1; }
+      .frame { fill: none; stroke: #e5e7eb; stroke-width: 3; }
+      .accent { fill: #dc2626; }
+      .title {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        font-size: 74px;
+        font-weight: 800;
+        letter-spacing: 6px;
+        fill: #f9fafb;
+      }
+      .sub {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        font-size: 20px;
+        letter-spacing: 3px;
+        fill: #9ca3af;
+      }
+      .tag {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+        font-size: 16px;
+        font-weight: 700;
+        fill: #ffffff;
+      }
+      .glitch-r {
+        fill: #ef4444;
+        opacity: 0.75;
+        animation: shiftR 2.6s infinite steps(1);
+      }
+      .glitch-c {
+        fill: #22d3ee;
+        opacity: 0.65;
+        animation: shiftC 2.6s infinite steps(1);
+      }
+      .scan {
+        fill: #dc2626;
+        opacity: 0.16;
+        animation: scanMove 4s linear infinite;
+      }
+      @keyframes shiftR {
+        0%, 86%, 100% { transform: translate(0, 0); }
+        88% { transform: translate(-6px, -2px); }
+        91% { transform: translate(5px, 1px); }
+        94% { transform: translate(-3px, 2px); }
+      }
+      @keyframes shiftC {
+        0%, 85%, 100% { transform: translate(0, 0); }
+        87% { transform: translate(6px, 2px); }
+        90% { transform: translate(-5px, -1px); }
+        93% { transform: translate(4px, -2px); }
+      }
+      @keyframes scanMove {
+        0% { transform: translateY(-40px); }
+        100% { transform: translateY(340px); }
+      }
+    </style>
+    <clipPath id="clipBox">
+      <rect x="24" y="24" width="1152" height="272" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clipBox)">
+    <rect class="bg" x="0" y="0" width="1200" height="320" />
+
+    
+    <path class="grid" d="M0 80H1200 M0 160H1200 M0 240H1200 M200 0V320 M400 0V320 M600 0V320 M800 0V320 M1000 0V320" />
+
+    
+    <rect class="frame" x="24" y="24" width="1152" height="272" />
+    <rect class="accent" x="24" y="24" width="240" height="36" />
+    <text class="tag" x="40" y="48">SYS // KADN RED</text>
+
+    
+    <text class="title glitch-c" x="600" y="168" text-anchor="middle">YECXZCODE</text>
+    <text class="title glitch-r" x="600" y="168" text-anchor="middle">YECXZCODE</text>
+    <text class="title" x="600" y="168" text-anchor="middle">YECXZCODE</text>
+
+    
+    <text class="sub" x="600" y="220" text-anchor="middle">MOBILE-FIRST BUILDER · LINUX/TERMUX · SECURITY EXPLORER</text>
+
+    
+    <rect class="scan" x="24" y="0" width="1152" height="28" />
+  </g>
+</svg>
