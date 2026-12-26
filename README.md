@@ -41,14 +41,13 @@ This profile is my workspace for experiments, learning, and things worth sharing
 
 </div>
 
-## Contribution Animation
+## Building in Progress
 
 <div align="center">
 
-<img width="95%" src="https://raw.githubusercontent.com/yecxzcode/yecxzcode/output/snake.svg" alt="Animated contribution graph" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=500&lines=Every+commit+is+progress.;Every+project+is+experience.;Keep+learning.+Keep+building." alt="Building in progress" />
 
 </div>
-
 ---
 
 <div align="center">
